@@ -1,0 +1,31 @@
+﻿  Projet n1.cpp
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(11,6): warning C4326: le type de retour de 'main' doit être 'int' au lieu de 'void'
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(294,8): warning C4477: 'scanf' : la chaîne de format '%s' nécessite un argument de type 'char *', mais l'argument variadique 1 est de type 'int *'
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(300,9): warning C4476: 'scanf' : caractère de champ de type ' ' inconnu dans le spécificateur de format
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(300,17): warning C4474: 'scanf' : trop d'arguments passés pour la chaîne de format
+      C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(300,17):
+      les espaces réservés et leurs paramètres attendent des arguments 0 variadiques, mais des arguments 1 ont été fournis
+  
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(306,19): warning C4477: 'fprintf' : la chaîne de format '%s' nécessite un argument de type 'char *', mais l'argument variadique 1 est de type 'int'
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(306,19): warning C4313: 'fprintf' : '%s' dans la chaîne de format est en conflit avec l'argument 1 de type 'int'.
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(575,15): warning C4473: 'fprintf' : nombre insuffisant d'arguments passés pour la chaîne de format
+      C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(575,15):
+      les espaces réservés et leurs paramètres attendent des arguments 9 variadiques, mais des arguments 5 ont été fournis
+      C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(575,15):
+      l'argument variadique manquant 6 est demandé par la chaîne de format '%s'
+  
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(584,15): warning C4473: 'fprintf' : nombre insuffisant d'arguments passés pour la chaîne de format
+      C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(584,15):
+      les espaces réservés et leurs paramètres attendent des arguments 9 variadiques, mais des arguments 5 ont été fournis
+      C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(584,15):
+      l'argument variadique manquant 6 est demandé par la chaîne de format '%s'
+  
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(765,16): warning C4477: 'fprintf' : la chaîne de format '% d' nécessite un argument de type 'int', mais l'argument variadique 1 est de type 'int *'
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(765,16): warning C4313: 'fprintf' : '%d' dans la chaîne de format est en conflit avec l'argument 1 de type 'int *'.
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(766,16): warning C4477: 'fprintf' : la chaîne de format '% d' nécessite un argument de type 'int', mais l'argument variadique 1 est de type 'int *'
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(766,16): warning C4313: 'fprintf' : '%d' dans la chaîne de format est en conflit avec l'argument 1 de type 'int *'.
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(767,16): warning C4477: 'fprintf' : la chaîne de format '% d' nécessite un argument de type 'int', mais l'argument variadique 1 est de type 'int *'
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(767,16): warning C4313: 'fprintf' : '%d' dans la chaîne de format est en conflit avec l'argument 1 de type 'int *'.
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(768,16): warning C4477: 'fprintf' : la chaîne de format '% d' nécessite un argument de type 'int', mais l'argument variadique 1 est de type 'int *'
+C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\Projet n1.cpp(768,16): warning C4313: 'fprintf' : '%d' dans la chaîne de format est en conflit avec l'argument 1 de type 'int *'.
+  Projet n1.vcxproj -> C:\Yessmine ghars\isims\yessmine-atelier\projet1\Projet n1\x64\Debug\Projet n1.exe

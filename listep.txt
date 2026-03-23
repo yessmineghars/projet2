@@ -1,0 +1,2 @@
+tomate 10
+yaourt 10
